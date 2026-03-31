@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Khám phá An Giang - Vùng đất của những ngọn núi thiêng, rừng tràm xanh ngát và nền văn hóa đa dạng. Trải nghiệm du lịch An Giang cùng chúng tôi.">
+    <title>Khám Phá An Giang | Du Lịch & Trải Nghiệm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fas fa-mountain-sun"></i>
+                <span>An Giang</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Trang Chủ</a></li>
+                <li><a href="#destinations" class="nav-link">Điểm Đến</a></li>
+                <li><a href="#cuisine" class="nav-link">Ẩm Thực</a></li>
+                <li><a href="#culture" class="nav-link">Văn Hóa</a></li>
+                <li><a href="#tips" class="nav-link">Kinh Nghiệm</a></li>
+                <li><a href="#contact" class="nav-link">Liên Hệ</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero_banner.png" alt="An Giang landscape" loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle" data-aos="fade-up">
+                <i class="fas fa-compass"></i> Miền Tây Sông Nước
+            </p>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                Khám Phá <span class="text-gradient">An Giang</span>
+            </h1>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="400">
+                Vùng đất của những ngọn núi thiêng liêng, rừng tràm xanh ngát <br>
+                và nền văn hóa đa sắc tộc phong phú nhất miền Tây Nam Bộ
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                <a href="#destinations" class="btn btn-primary">
+                    <i class="fas fa-map-marked-alt"></i> Khám Phá Ngay
+                </a>
+                <a href="#culture" class="btn btn-outline">
+                    <i class="fas fa-play-circle"></i> Tìm Hiểu Thêm
+                </a>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="7">0</span>
+                    <span class="stat-label">Ngọn Núi</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Điểm Tham Quan</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="4">0</span>
+                    <span class="stat-label">Dân Tộc</span>
+                </div>
+            </div>
+        </div>
+        <a href="#destinations" class="scroll-indicator" aria-label="Scroll down">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Cuộn xuống</span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-info-circle"></i> Giới thiệu</span>
+                <h2 class="section-title">An Giang – <span class="text-gradient">Vùng Đất Bảy Núi</span></h2>
+                <p class="section-desc">An Giang nằm ở phía Tây Nam Việt Nam, là tỉnh đầu nguồn sông Cửu Long với diện tích hơn 3.500 km². Nơi đây nổi tiếng với vùng Bảy Núi hùng vĩ, những cánh đồng lúa bát ngát và nền văn hóa đa dạng của người Kinh, Khmer, Chăm và Hoa.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-up">
+                    <div class="about-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Thiên Nhiên Hùng Vĩ</h3>
+                    <p>Vùng Bảy Núi với những ngọn núi sừng sững giữa đồng bằng, tạo nên cảnh quan độc đáo hiếm có ở miền Tây.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="about-icon">
+                        <i class="fas fa-gopuram"></i>
+                    </div>
+                    <h3>Văn Hóa Đa Dạng</h3>
+                    <p>Nơi giao thoa của 4 dân tộc Kinh – Khmer – Chăm – Hoa, tạo nên bức tranh văn hóa phong phú và đặc sắc.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="about-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Ẩm Thực Đặc Sắc</h3>
+                    <p>Nền ẩm thực phong phú với bún cá, bánh xèo, gỏi sầu đâu, mắm cá linh... mang đậm hương vị miền sông nước.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="about-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Mùa Nước Nổi</h3>
+                    <p>Trải nghiệm mùa nước nổi độc đáo từ tháng 8-11, khi cánh đồng hóa thành biển nước mênh mông tuyệt đẹp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations-section" id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-map-location-dot"></i> Điểm đến</span>
+                <h2 class="section-title">Danh Lam <span class="text-gradient">Thắng Cảnh</span></h2>
+                <p class="section-desc">Khám phá những địa điểm du lịch nổi tiếng và hấp dẫn nhất tại An Giang, nơi thiên nhiên và con người hòa quyện tạo nên vẻ đẹp khó quên.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Tất cả</button>
+                <button class="filter-btn" data-filter="nature">Thiên nhiên</button>
+                <button class="filter-btn" data-filter="culture">Tâm linh</button>
+                <button class="filter-btn" data-filter="experience">Trải nghiệm</button>
+            </div>
+
+            <div class="destinations-grid">
+                <!-- Núi Cấm -->
+                <div class="destination-card" data-category="nature" data-aos="fade-up">
+                    <div class="card-image">
+                        <img src="images/nui_cam.png" alt="Núi Cấm - Thiên Cấm Sơn" loading="lazy">
+                        <div class="card-badge">
+                            <i class="fas fa-fire"></i> Hot
+                        </div>
+                        <div class="card-overlay">
+                            <button class="card-btn-view" data-lightbox="nui_cam">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag tag-nature"><i class="fas fa-leaf"></i> Thiên nhiên</span>
+                            <span class="tag tag-culture"><i class="fas fa-gopuram"></i> Tâm linh</span>
+                        </div>
+                        <h3 class="card-title">Núi Cấm – Thiên Cấm Sơn</h3>
+                        <p class="card-desc">Ngọn núi cao nhất vùng Bảy Núi (710m), được mệnh danh là "nóc nhà miền Tây" với khí hậu mát mẻ, chùa chiền cổ kính và cáp treo hiện đại.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-location-dot"></i> Tịnh Biên</span>
+                            <span><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rừng Tràm Trà Sư -->
+                <div class="destination-card" data-category="nature" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="images/tra_su.png" alt="Rừng Tràm Trà Sư" loading="lazy">
+                        <div class="card-badge badge-eco">
+                            <i class="fas fa-leaf"></i> Eco
+                        </div>
+                        <div class="card-overlay">
+                            <button class="card-btn-view" data-lightbox="tra_su">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag tag-nature"><i class="fas fa-leaf"></i> Thiên nhiên</span>
+                            <span class="tag tag-eco"><i class="fas fa-tree"></i> Sinh thái</span>
+                        </div>
+                        <h3 class="card-title">Rừng Tràm Trà Sư</h3>
+                        <p class="card-desc">Khu rừng tràm ngập nước rộng 845 ha, là \"lá phổi xanh\" của An Giang với hệ sinh thái phong phú, đặc biệt đẹp vào mùa nước nổi.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-location-dot"></i> Tịnh Biên</span>
+                            <span><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tà Pạ -->
+                <div class="destination-card" data-category="nature" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="images/ta_pa.png" alt="Hồ Tà Pạ" loading="lazy">
+                        <div class="card-badge badge-new">
+                            <i class="fas fa-sparkles"></i> Mới
+                        </div>
+                        <div class="card-overlay">
+                            <button class="card-btn-view" data-lightbox="ta_pa">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag tag-nature"><i class="fas fa-leaf"></i> Thiên nhiên</span>
+                            <span class="tag tag-adventure"><i class="fas fa-camera"></i> Check-in</span>
+                        </div>
+                        <h3 class="card-title">Hồ Tà Pạ</h3>
+                        <p class="card-desc">Hồ nước xanh ngắt nằm trên đỉnh núi Tà Pạ, được ví như "tuyệt tình cốc" phiên bản miền Tây với khung cảnh sơn thủy hữu tình.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-location-dot"></i> Tri Tôn</span>
+                            <span><i class="fas fa-star"></i> 4.7</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Miếu Bà Chúa Xứ -->
+                <div class="destination-card" data-category="culture" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-image">
+                        <img src="images/chua_ba.png" alt="Miếu Bà Chúa Xứ" loading="lazy">
+                        <div class="card-badge badge-sacred">
+                            <i class="fas fa-dharmachakra"></i> Linh thiêng
+                        </div>
+                        <div class="card-overlay">
+                            <button class="card-btn-view" data-lightbox="chua_ba">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag tag-culture"><i class="fas fa-gopuram"></i> Tâm linh</span>
+                            <span class="tag tag-history"><i class="fas fa-landmark"></i> Di tích</span>
+                        </div>
+                        <h3 class="card-title">Miếu Bà Chúa Xứ Núi Sam</h3>
+                        <p class="card-desc">Ngôi miếu linh thiêng nhất Nam Bộ, thu hút hàng triệu lượt khách mỗi năm. Lễ hội Vía Bà diễn ra vào tháng 4 Âm lịch vô cùng hoành tráng.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-location-dot"></i> Châu Đốc</span>
+                            <span><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Núi Sam -->
+                <div class="destination-card" data-category="culture" data-aos="fade-up">
+                    <div class="card-image">
+                        <img src="images/nui_sam.png" alt="Núi Sam" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-btn-view" data-lightbox="nui_sam">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag tag-culture"><i class="fas fa-gopuram"></i> Tâm linh</span>
+                            <span class="tag tag-nature"><i class="fas fa-leaf"></i> Thiên nhiên</span>
+                        </div>
+                        <h3 class="card-title">Núi Sam – Châu Đốc</h3>
+                        <p class="card-desc">Ngọn núi linh thiêng với hàng chục ngôi chùa, am, miếu. Từ đỉnh núi có thể ngắm toàn cảnh Châu Đốc và biên giới Campuchia.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-location-dot"></i> Châu Đốc</span>
+                            <span><i class="fas fa-star"></i> 4.6</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chợ Nổi Long Xuyên -->
+                <div class="destination-card" data-category="experience" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="images/hero_banner.png" alt="Chợ nổi Long Xuyên" loading="lazy">
+                        <div class="card-badge badge-experience">
+                            <i class="fas fa-ship"></i> Trải nghiệm
+                        </div>
+                        <div class="card-overlay">
+                            <button class="card-btn-view" data-lightbox="cho_noi">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag tag-adventure"><i class="fas fa-ship"></i> Trải nghiệm</span>
+                            <span class="tag tag-local"><i class="fas fa-users"></i> Dân gian</span>
+                        </div>
+                        <h3 class="card-title">Chợ Nổi Long Xuyên</h3>
+                        <p class="card-desc">Chợ nổi sầm uất trên sông Hậu, nơi giao thương của hàng trăm ghe thuyền mỗi sáng sớm. Trải nghiệm văn hóa sông nước đặc trưng miền Tây.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-location-dot"></i> Long Xuyên</span>
+                            <span><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cuisine Section -->
+    <section class="cuisine-section" id="cuisine">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-bowl-food"></i> Ẩm Thực</span>
+                <h2 class="section-title">Hương Vị <span class="text-gradient">An Giang</span></h2>
+                <p class="section-desc">Nền ẩm thực đa dạng, phong phú mang đậm bản sắc miền sông nước Cửu Long, kết hợp tinh hoa của nhiều nền văn hóa.</p>
+            </div>
+            <div class="cuisine-showcase">
+                <div class="cuisine-image" data-aos="fade-right">
+                    <img src="images/cuisine.png" alt="Ẩm thực An Giang" loading="lazy">
+                    <div class="cuisine-float-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Top ẩm thực<br>miền Tây</span>
+                    </div>
+                </div>
+                <div class="cuisine-list" data-aos="fade-left">
+                    <div class="cuisine-item">
+                        <div class="cuisine-icon">🍜</div>
+                        <div class="cuisine-info">
+                            <h3>Bún Cá Châu Đốc</h3>
+                            <p>Món ăn đặc trưng nhất với nước lèo đậm đà từ mắm cá, ăn kèm rau sống và bông điên điển.</p>
+                        </div>
+                    </div>
+                    <div class="cuisine-item">
+                        <div class="cuisine-icon">🥞</div>
+                        <div class="cuisine-info">
+                            <h3>Bánh Xèo An Giang</h3>
+                            <p>Bánh xèo giòn rụm, nhân tôm thịt đầy đặn, cuốn rau rừng chấm nước mắm chua ngọt.</p>
+                        </div>
+                    </div>
+                    <div class="cuisine-item">
+                        <div class="cuisine-icon">🥗</div>
+                        <div class="cuisine-info">
+                            <h3>Gỏi Sầu Đâu</h3>
+                            <p>Món gỏi độc đáo với lá sầu đâu có vị đắng nhẹ, trộn cùng khô cá, tôm và nước mắm me.</p>
+                        </div>
+                    </div>
+                    <div class="cuisine-item">
+                        <div class="cuisine-icon">🐟</div>
+                        <div class="cuisine-info">
+                            <h3>Mắm Cá Linh</h3>
+                            <p>Đặc sản mùa nước nổi, cá linh tươi kho lạt hoặc nấu lẩu chua ăn kèm bông điên điển.</p>
+                        </div>
+                    </div>
+                    <div class="cuisine-item">
+                        <div class="cuisine-icon">🍚</div>
+                        <div class="cuisine-info">
+                            <h3>Cơm Tấm Long Xuyên</h3>
+                            <p>Khác biệt với Sài Gòn, cơm tấm Long Xuyên dùng hạt tấm nhỏ, ăn kèm sườn nướng và bì.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture & Festival Section -->
+    <section class="culture-section" id="culture">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-masks-theater"></i> Văn Hóa</span>
+                <h2 class="section-title">Lễ Hội & <span class="text-gradient">Văn Hóa</span></h2>
+                <p class="section-desc">An Giang là nơi hội tụ của nhiều nền văn hóa, tạo nên những lễ hội đặc sắc và truyền thống văn hóa phong phú quanh năm.</p>
+            </div>
+            <div class="culture-timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker">
+                        <i class="fas fa-dharmachakra"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Tháng 4 Âm Lịch</span>
+                        <h3>Lễ Hội Vía Bà Chúa Xứ</h3>
+                        <p>Lễ hội lớn nhất An Giang, thu hút hàng triệu khách hành hương từ khắp nơi về viếng Miếu Bà Chúa Xứ Núi Sam. Các nghi thức trang trọng, lễ rước kiệu hoành tráng và nhiều hoạt động văn hóa đặc sắc.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-marker">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Tháng 10 Âm Lịch</span>
+                        <h3>Lễ Hội Đua Bò Bảy Núi</h3>
+                        <p>Lễ hội truyền thống độc đáo của đồng bào Khmer vùng Bảy Núi. Những đôi bò khỏe mạnh thi đua trên đường ruộng, tạo nên không khí sôi động và hào hứng.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Tháng 8 – 11</span>
+                        <h3>Mùa Nước Nổi</h3>
+                        <p>Mùa nước nổi biến An Giang thành một vùng sông nước mênh mông. Du khách có thể trải nghiệm đánh bắt cá, hái bông điên điển, và thưởng thức ẩm thực mùa nước.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-marker">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Quanh năm</span>
+                        <h3>Văn Hóa Chăm – Khmer</h3>
+                        <p>Tham quan các làng Chăm bên sông Hậu, khám phá thánh đường Hồi giáo, trải nghiệm dệt thổ cẩm truyền thống và tìm hiểu phong tục tập quán độc đáo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Tips Section -->
+    <section class="tips-section" id="tips">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-lightbulb"></i> Kinh Nghiệm</span>
+                <h2 class="section-title">Mẹo <span class="text-gradient">Du Lịch</span></h2>
+                <p class="section-desc">Những kinh nghiệm hữu ích giúp chuyến đi của bạn đến An Giang trở nên trọn vẹn và đáng nhớ hơn.</p>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card" data-aos="zoom-in">
+                    <div class="tip-number">01</div>
+                    <div class="tip-icon"><i class="fas fa-calendar-alt"></i></div>
+                    <h3>Thời Điểm Lý Tưởng</h3>
+                    <p>Tháng 8–11 để trải nghiệm mùa nước nổi. Tháng 4 ÂL để dự lễ Vía Bà. Tháng 1–3 thời tiết mát mẻ, dễ chịu nhất.</p>
+                </div>
+                <div class="tip-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="tip-number">02</div>
+                    <div class="tip-icon"><i class="fas fa-route"></i></div>
+                    <h3>Di Chuyển</h3>
+                    <p>Từ TP.HCM đi xe khách khoảng 6 tiếng hoặc bay đến sân bay Cần Thơ rồi đi tiếp. Thuê xe máy là cách tốt nhất để khám phá.</p>
+                </div>
+                <div class="tip-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="tip-number">03</div>
+                    <div class="tip-icon"><i class="fas fa-hotel"></i></div>
+                    <h3>Lưu Trú</h3>
+                    <p>Châu Đốc và Long Xuyên có nhiều khách sạn từ bình dân đến cao cấp. Thử homestay tại các làng Chăm để có trải nghiệm đặc biệt.</p>
+                </div>
+                <div class="tip-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="tip-number">04</div>
+                    <div class="tip-icon"><i class="fas fa-suitcase"></i></div>
+                    <h3>Chuẩn Bị</h3>
+                    <p>Mang theo kem chống nắng, mũ nón, giày thoải mái để leo núi. Đừng quên máy ảnh để lưu giữ những khoảnh khắc tuyệt đẹp!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-section">
+        <div class="cta-bg">
+            <img src="images/tra_su.png" alt="" loading="lazy">
+            <div class="cta-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Sẵn Sàng Khám Phá An Giang?</h2>
+                <p>Đặt lịch trình du lịch ngay hôm nay và bắt đầu hành trình khám phá vùng đất Bảy Núi huyền thoại!</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary btn-lg">
+                        <i class="fas fa-paper-plane"></i> Đặt Lịch Ngay
+                    </a>
+                    <a href="tel:0123456789" class="btn btn-outline btn-lg">
+                        <i class="fas fa-phone"></i> Hotline: 0123 456 789
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-envelope"></i> Liên hệ</span>
+                <h2 class="section-title">Liên Hệ <span class="text-gradient">Với Chúng Tôi</span></h2>
+                <p class="section-desc">Bạn cần tư vấn hoặc có câu hỏi? Đừng ngần ngại liên hệ, chúng tôi luôn sẵn sàng hỗ trợ bạn!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Địa Chỉ</h4>
+                            <p>Số 10, Trần Hưng Đạo<br>TP. Long Xuyên, An Giang</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Điện Thoại</h4>
+                            <p>0123 456 789<br>0987 654 321</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@dulichanagiang.vn<br>booking@dulichanagiang.vn</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Giờ Làm Việc</h4>
+                            <p>Thứ 2 – Thứ 7: 8:00 – 17:30<br>Chủ nhật: 8:00 – 12:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link" aria-label="Tiktok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-aos="fade-left">
+                    <div class="form-group">
+                        <label for="name">Họ và Tên</label>
+                        <input type="text" id="name" name="name" placeholder="Nhập họ tên của bạn" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Số Điện Thoại</label>
+                            <input type="tel" id="phone" name="phone" placeholder="0xxx xxx xxx">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Chủ đề</label>
+                        <select id="subject" name="subject">
+                            <option value="">-- Chọn chủ đề --</option>
+                            <option value="booking">Đặt tour du lịch</option>
+                            <option value="info">Thông tin điểm đến</option>
+                            <option value="hotel">Đặt phòng khách sạn</option>
+                            <option value="other">Khác</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Nội dung</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Nhập nội dung tin nhắn..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fas fa-paper-plane"></i> Gửi Tin Nhắn
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,40 C360,120 720,0 1080,60 C1260,90 1380,40 1440,50 L1440,0 L0,0 Z" fill="currentColor"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-mountain-sun"></i>
+                        <span>An Giang Travel</span>
+                    </a>
+                    <p>Khám phá vẻ đẹp hoang sơ và văn hóa đặc sắc của vùng đất Bảy Núi, nơi thiên nhiên và con người hòa quyện tạo nên những trải nghiệm khó quên.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Điểm đến</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Núi Cấm</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Rừng Tràm Trà Sư</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Hồ Tà Pạ</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Miếu Bà Chúa Xứ</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Núi Sam</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Dịch vụ</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Tour du lịch</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Đặt phòng</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Thuê xe</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Hướng dẫn viên</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Nhận tin mới</h4>
+                    <p>Đăng ký để nhận thông tin ưu đãi và tin tức du lịch mới nhất.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Email của bạn..." required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 An Giang Travel. Thiết kế với <i class="fas fa-heart" style="color: #ef4444;"></i> cho vùng đất Bảy Núi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
